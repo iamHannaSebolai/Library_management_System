@@ -1,0 +1,542 @@
+/*Font Family*/
+@font-face {
+    font-family: WorkSans;
+    src: url("./font/WorkSans/static/WorkSans-Regular.ttf");
+}
+@font-face {
+    font-family: WorkSans1;
+    src: url("./font/WorkSans/static/WorkSans-Bold.ttf");
+}
+
+@font-face {
+    font-family:Inter;
+    src: url("./font/static/Inter_28pt-Regular.ttf");
+}
+/*_______________________________________________________________*/
+
+/*Root*/
+:root{
+    --primary:#e69419;
+    --background-light: #f8f7f6;
+    --background-dark: #211b11;
+}
+/*_______________________________________________________________*/
+
+/*Body*/
+body{
+    font-family: WorkSans;
+    background-color: #F8F7F6;
+}
+/*
+* {
+  box-sizing: border-box;
+}*/
+/*_______________________________________________________________*/
+
+/*<!--Navigation Bar-->*/
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FEFDFD;
+}
+    /*-Left-*/
+.nav-left{
+    
+    display: flex;
+    margin-left: 5vh;
+    
+}
+.nav-left h2{
+    font-size: 28px;
+    padding-left: 1vh;
+    padding-right: 2vh;
+    font-family: WorkSans1
+}
+    /*------------*/
+
+    /*-middle-*/
+.nav-links a{
+    text-decoration: none;
+    padding-right: 2vh;
+    font-size: 18px;
+    color: grey;
+    
+}
+#link-coloured{
+    color: #e69419;
+}
+    /*------------*/
+    /*-right-*/
+.nav-right{
+    
+}
+.nav-right img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    
+}
+
+/*_______________________________________________________________*/
+hr{
+    border: 0.5 solid #ddd;
+    margin-bottom: 5vh;
+}
+/*_______________________________________________________________*/
+main{
+    width: 80%;
+    margin: auto;
+}
+/*_______________________________________________________________*/
+/*Section2-*/
+.sec2{
+    margin-bottom: 7vh;
+    
+}
+.sec2 h1{
+    font-size: 42px;
+    font-family: WorkSans1;
+}
+    /*------------*/
+.sec2 p{
+    font-size: 22px;
+    color: #888;
+}
+
+/*_______________________________________________________________*/
+
+/*Section3 - Widgets*/
+h2{
+    font-size: 32px;
+    font-family: WorkSans1; 
+    margin-bottom: 2vh;
+}
+.sec3{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5vh;
+    margin-bottom: 10vh;
+}
+/*------------*/
+.widgets{
+    display: flex;
+    border:1px solid #ddd;
+    width: 20%;
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    background-color: #FEFDFD;
+}
+/*------------*/
+.widget-img{
+    border: solid #ddd;
+    width: 20%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    margin-right: 2vh;
+    
+}
+.widget-img img{
+    padding: 10px;   
+}
+/*------------*/
+.widgets p{
+    color: #888;
+    font-size: 18px;
+}
+/*_______________________________________________________________*/
+
+/*Section4 - Book Management*/
+.sec4{
+    display: flex;
+    justify-content: space-between;
+}
+/*------------*/
+
+ /*-leftt-*/
+ .sec4-left{
+    border:1px solid #ddd;
+    border-radius: 24px;
+    width:65%;
+    padding-left: 2vh;
+    background-color: #FEFDFD;
+ }
+ .sec4-left h4{
+    padding-top: 1vh;
+    padding-bottom: 1ch;
+ }
+ h4{
+    font-size: 22px;
+    font-family: WorkSans1;
+ }
+ table{
+    width: 90%;
+    margin-bottom: 5vh;
+
+ }
+
+th,td{
+    padding-left: 2vh;
+}
+
+/*column*/
+th{
+    font-size: 18px;
+    padding: 15px;
+    background-color: #ddd;
+    
+}
+
+tr{
+    border: 1px solid #ddd;
+    
+}
+
+/*row*/
+td{
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+}
+td p{
+    font-size: 16px;
+    color: black;
+
+}
+td button{
+    border-radius: 24px;
+    border: none;
+}
+.action-but button{
+    background-color: white;
+    color:#888;
+}
+#avai{
+    background-color: #A8CEB5;
+}
+#avai1{
+    background-color: #F0E7B3;
+}
+#avai2{
+    background-color: #DAA9A9;
+}
+
+/*------------*/
+
+ /*-right-*/
+ .sec4-right{
+    width: 30%;
+    border:1px solid #ddd;
+    border-radius: 24px;
+    padding-left: 2vh;
+    background-color: #FEFDFD;
+ }
+
+ .sec4-right h4{
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+ }
+ .sec4-right p{
+    font-size: 18px;
+    color: black;
+ }
+ .sec4-right input{
+    width:80%;
+    padding: 1vh;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: #A3A8B1;
+    
+ }
+ .sec4-right button{
+    width:80%;
+    padding: 1vh;
+    font-size: 20px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 2vh;
+    background-color: #e69419;
+    color: white;
+ }
+/*------------*/
+/*_______________________________________________________________*/
+
+/*Section5 - User Management*/
+.sec5{
+    border:1px solid #ddd;
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 1vh; 
+    margin-bottom: 5vh;
+    background-color: #FEFDFD;
+}
+.sec5-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ddd;
+    border-radius: 24px;
+    padding:10px;
+    padding-left: 2vh;
+    padding-right: 2vh;
+    margin-right: 2vh;
+    margin-bottom: 2vh;
+}
+#user-name{
+    font-size: 24px;
+    color: black;
+    margin-bottom: 0px;
+}
+.sec5-info p{
+    font: 20px;
+    color: #888;
+}
+/*------------*/
+.sec5-but{
+
+}
+#approve-but{
+    padding: 10px 24px;
+    background-color: green;
+    color: white;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    border: none;
+}
+#deny-but{
+    padding:10px 24px;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+}
+/*------------*/
+.sec5-bottom{
+    margin-bottom: 2vh;
+}
+.sec5-bottom input{
+    width:90%;
+    padding: 1vh;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: #A3A8B1;
+}
+.sec5-bottom button{
+    padding:10px 24px;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    background-color: #e69419;
+    color: white;
+    border: none;
+}
+/*_______________________________________________________________*/
+
+/*Section6 - Borrow & Return Management*/
+.sec6{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10vh;
+}
+.sec6-left{
+    width: 40%;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    padding-left: 2vh;
+    padding-top: 2vh;
+    background-color: #FEFDFD;
+}
+.sec6-left h4{
+    
+    padding-bottom: 1vh;
+
+}
+.sec6-left p{
+    font-size: 18px;
+    
+}
+.sec6-left input{
+    width:90%;
+    padding: 1vh;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: #A3A8B1;
+}
+.sec6-left button{
+    padding-top: 1vh;
+    padding:10px 40px;
+    width: 43%;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    background-color: #e69419;
+    color: white;
+    border: none;
+    margin-top: 1vh;
+    margin-bottom: 2vh;
+}
+#bor-but{
+    background-color: blue;
+    margin-right: 2vh;
+}
+/*------------*/
+.sec6-right{
+    width: 50%;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    padding-left: 2vh;
+    padding-top: 2vh;
+    background-color: #FEFDFD;
+}
+.sec6-right h4{
+    padding-bottom: 1vh;
+}
+#sec6-p{
+    font-size: 18px;
+    color: #A3A8B1;
+    padding-bottom: 1vh;
+}
+
+.sec6-text{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.sec6-text p{
+    font-size: 18px;
+     
+    
+}
+.sec6-text a{
+    font-size: 18px;
+    color: #e69419;
+    padding-right: 2vh;
+}
+.sec6-right button{
+    padding:10px 40px;
+    width: 95%;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    background-color: #e69419;
+    color: white;
+    border: none;
+}
+/*_______________________________________________________________*/
+
+/*Section7 - Reservation Management*/
+.sec7 table{
+    width: 100%;
+    margin-bottom: 10vh;
+}
+.sec7 table td{
+    font-size: 18px;
+}
+/*------------*/
+.sec7 input{
+    border: none;
+}
+/*------------*/
+#sec7-but, #sec7-but1{
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    font-family: WorkSans1;
+}
+#sec7-but{
+    background-color: green;
+}
+#sec7-but1{
+    background-color: red;
+}
+/*padding: 10px 24px;
+    background-color: green;
+    color: white;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    border: none;*/
+/*------------*/
+/*_______________________________________________________________*/
+/*Section8 - Reportst*/
+.sec8{
+    display: flex;
+    justify-content: space-between;
+    
+    margin-bottom: 10vh;
+}
+/*------------*/
+.widget1{
+    border: 1px solid #A3A8B1;
+    width: 30%;
+    border-radius: 24px;
+    text-align: center;
+    background-color: #FEFDFD;
+}
+.widget1 img{
+    width: 10%;
+    stroke: #211b11;
+}
+.widget1 p{
+    font-size: 16px;
+}
+.widget1 a{
+    color: #e69419;
+    font-size: 18px;
+}
+/*_______________________________________________________________*/
+/*Section9 - Profile Settings*/
+.sec9{
+    
+    border:1px solid #ddd;
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 1vh; 
+    margin-bottom: 5vh;
+    background-color: #FEFDFD;
+}
+.sec9 p{
+    font-size: 18px;
+    color: black;
+    margin-top: 1vh;
+}
+.sec9 input{
+    width:30%;
+    padding: 1vh;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: #A3A8B1;
+}
+.sec9 button{
+    width:10%;
+    padding: 1vh;
+    font-size: 18px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 2vh;
+    background-color: #e69419;
+    color: white;
+}
+::placeholder{
+    font-size: 18px;
+    color: black;
+}
+/*------------*/
+/*_______________________________________________________________*/

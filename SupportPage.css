@@ -1,0 +1,30 @@
+/**/
+
+
+
+.search-div {
+/*position: absolute;*/
+right: 25px;
+margin-top: 70px;
+display: flex;
+}
+
+.search-button {
+color:black;
+margin: 5px;
+border: none;
+background: none;
+padding: 0;
+
+}
+
+.search {
+    /*position: relative;*/
+
+border-color:black;
+width: 70%;
+border-style: solid;
+padding: 6px;
+border-radius: 25px;
+font-size: 16px;
+}

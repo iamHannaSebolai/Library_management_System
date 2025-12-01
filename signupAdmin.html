@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>Library Management System - SignUp Page</title> 
+        <link rel="stylesheet" href="./signup.css">
+    </head>
+    <body>
+        <!--Navigation Bar-->
+        <nav>
+            <h2>Library Management System</h1>
+        </nav>
+        <!--Form section-->
+        <form >
+            <!----text-->
+            <div class="text">
+                <h1>Create Admin Account</h1>
+                <p>Accessible only via Admin invite code.</p>
+            </div>
+            <!--________________________--> 
+
+            <!----Enter information-->
+            <div class="input-box">
+                <p>Full Name</p>
+                <input type="text" placeholder="Albus Dumbledore" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Email Address</p>
+                <input type="email" placeholder="headmaster@hogwarts.edu" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Password</p>
+                <input type="password" placeholder="*****" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Confirm Password</p>
+                <input type="password" placeholder="*****" required>
+            </div>
+            <!------------------------>
+            <div>
+                <p>Admin Code</p>
+                <input id="Admin-input"
+                type="number" required placeholder="Enter your invite code">
+            </div>
+            <!----SignUp Button-->
+            <div>
+                <button type="submit" id="Librian-but">Sign Up</button>
+            </div>
+            <!--________________________-->
+        </form>
+    </body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>Library Management System - Forgot Password Page</title> 
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="./StudentPortal.css">
+    </head>
+    
+    <body>
+        <!--Navigation Bar-->
+        <nav>
+            <!--Left-->
+            <div class="nav-left">
+                <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93s3.05-7.44 7-7.93v15.86zm2-15.86c1.03.13 2 .45 2.87.93H13v-.93zM13 7h5.24c.25.31.48.65.68 1H13V7zm0 3h6.74c.08.33.15.66.19 1H13v-1zm0 3h6.92c-.04.34-.11.67-.19 1H13v-1zm0 3h5.87c-.38.48-.83.89-1.35 1.22l-4.52-4.52V16z"></path></svg>
+                <div class="nav-text">
+                    <h1>BookHaven</h1>
+                    <a href="#" id="link-used">Home</a>
+                    <a href="./studentDash.html">My Books</a>
+                    <a href="#">Wishlist</a>
+                    <a href="#">History</a>
+                </div>
+                
+            </div>
+            <!------------------------>
+
+            <!--right-->
+            <div class="nav-right">
+                <h3>Welcome, <Span id="display-userName"></Span></h3>
+                <!-- 
+                <form action="" id="nav-form">
+                    <span class="glyphicon glyphicon-search" id="search-icon"></span><input type="text" class="search"  placeholder="Search">
+                    
+                </form> -->
+                
+                <button id="noti-but"><span><img src="./profile images/bell.png" alt=""></span></button>
+                <img id="profile" src="./profile images/avatar-ali.png" alt="">
+            </div>
+        </nav>
+
+        <hr>
+
+        <!--Main section-->
+        <main>
+
+            <!--Left-->
+            <div id="filter">
+                <h2>Filters</h2> 
+                <h3>Categories</h3>
+
+                <div id="genre-filter">
+                    <label for=""> <input type="checkbox" value="All" id="checkbox">all</label> 
+                </div>
+
+                <!---
+
+                <label for="Fiction">
+                    <input type="checkbox" value="Fiction" id="checkbox">
+                    <span>Fiction</span>
+                </label>
+               
+                
+                <label for="Non-Fiction">
+                    <input type="checkbox" value="Non-Fiction" id="checkbox">
+                    <span>Non-Fiction</span>
+                </label>
+              
+                
+                <label for="Science">
+                    <input type="checkbox" value="Science Fiction" id="checkbox">
+                    <span>Science Fiction</span>
+                </label>
+                
+                
+                <label for="Mystery">
+                    <input type="checkbox" value="Mystery" id="checkbox">
+                    <span>Mystery</span>
+                </label>
+                
+                
+                <label for="Biography">
+                    <input type="checkbox" value="Biography" id="checkbox">
+                    <span>Biography</span>
+                </label>
+                ----->
+                <h3>Availability</h3>
+                
+                <label for="Now">
+                    <input type="checkbox" value="Now" id="checkbox">
+                    <span>Available Now</span>
+                </label>
+            </div>
+            <!------------------------>
+
+            <!--right-->
+
+            <section class="main-right">
+                <!--Top-->
+                <form action="">
+                    <button type="submit" id="search-icon1"><i class="fa fa-search"></i></button>
+                    <input type="text" class="search" id="search-i" placeholder="Search for books by title,author or keyword..." >
+                </form>
+                <!-----________--->
+
+                <!--Middle-->
+                <section class="main-middle">
+                    
+                    <div class="middle-left">
+                        <span id="middle-text">Sort by:</span>
+                        <button id="but1" type="">Newest</button>
+                        <button id="but2">Most Popular</button>
+                        <button id="but3" >Author A-Z</button>
+                    </div>
+
+                    <div class="middle-right">
+                        <button class="grid-view" ><span class="glyphicon glyphicon-th-large"></span></button>
+                        <button class="list-view">
+                            <span class="glyphicon glyphicon-th-list"></span>
+                        </button>
+                    </div>
+                </section>
+                
+                <!-----________--->
+
+                <!--Bottom-->
+                <div class="main-books">
+                    <!----
+                    <div class="widgets">
+                        <div>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK71EU3M6t562k5SgzbUossKnGfrQJBLKOtxJuZOtME6mU6akIEcZ1C0VSsZNZpbgtpMnuMZNjyELvsdEF9Pi3e1HnSSl4TvRonqXTsHiCJqiT8SunTv--9uayd4LA2URNz2I1XQSgo_VLy27wM98Oma37W-Tv-UuoKA0hlzZsa9zNEJbNXD6KrHEdbUds63wr8erwJnk4k3d6aEcqZ8m8qzWu2ZYPTlsf-dXeezZtJKIJbtZkL4RyzzuUiJnOBgCj1XvvZV_PlqM" alt="">
+                        </div>
+                        <button id="Availability">Available</button>
+                        
+                        
+                        <div class="widget-text">
+                            <h3>The Secret Garden</h3>
+                            <p>Frances Burnett</p>
+                        </div>
+                        
+                        <div id="widget-button">
+                            <button>Borrow</button>
+                            <button>Return</button>
+                        </div>
+                    </div>------>
+                    <!----===================--->
+                    <!-----
+                    <div class="widgets">
+                        <div>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgFELcLHAMI6SB2nYMEbmUNyZTcpqQPJkOqo6k8FVMvxyM8JQzxYWVdQigYVwnfvWccVM0b2BHOZ3yeaYvz0atF0Tebi_4DTCr76LZaxuob8U2l0oCgtCBkpiwLxOhmoo1pR4qODHS7EQF1lIaSXfDkoCNrKsO6jgh1qOUYGoY5ze2Y_183p4WvyxSMNzIjSnCWmK4rx3jYUs6pv90_u2EueXvzzGrCVcack82oOwmPH6NOQ7Ulqs4JCNdh3isg6IT4wSmcLNHKxA" alt="">
+                        </div>
+                        <button id="not-avaiable">On Loan</button>
+                        
+                         
+                         <div class="widget-text">
+                            <h3>Pride and Prejudice</h3>
+                            <p>Jane Austen</p>
+                         </div>
+                         
+                          <div id="widget-button">
+                            <button>Borrow</button>
+                            <button>Return</button>
+                        </div>
+                    </div>----->
+                     <!----******--->
+                    <!----===================--->
+                    <!-----
+                    <div class="widgets">
+                        <div>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPIlGZGM0FPTucdMA-7Lm0FrEQlIbtLLOfe6Xe8DOgJJHKXxsC_bfbvbFXZwg_DlklW2GUDTnDHF8iAHrpZydK6UHXOnYE3fR3_HhejDDi_jcTmwxjDnMC3JEL1PHLo6BQt7VHbNnlfuD8LhbvHZ2DL_Ff_XQZ0RVUDPz8FnMEZFg8bLo4mEuMRXN3cU3e5oCg8-EBpGBuLWevvJX3I7FP-mQF6egSS_0KoWgF_AmeesyypmnSBkU1EGcnIDvq1MZHmETpEDYbmyM" alt="">
+                        </div>
+                        <button id="Availability">Available</button>
+                         
+                         <div class="widget-text">
+                            <h3>To Kill a Morkingbird</h3>
+                            <p>Harper Lee</p>
+                            
+                         </div>
+                          
+                        <div id="widget-button">
+                            <button>Borrow</button>
+                            <button>Return</button>
+                        </div>
+                          
+                    </div>----->
+                    <!----===================--->
+                    <!-----
+                    <div class="widgets">
+                        <div>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHMphV73y0KPxmxr43OsM4rkB3V_WFFrADp-ai1KUpEOAYqAzIyTrc3VX3hi2oYmSJpG0oKjSx4g3w6eYrygPIvVmTPvXpFmtT7o92F1bal454iA7qymBSuicDyeGsaU_UA6B6ZObQMthLsrm8S0QNsE8IQ_ZtTtNjMUjmDpxZ-C1v6reaPWx0Uo1hU1r-zWLE-auAF1AMOlR13eftemYkRpWGyxKl8-9Arl4r1y5nOIDaLWmdpOtjiC91E0NIDsW6S2qg_kDzGMs" alt="">
+                        </div>
+                        <button id="Availability">Available</button>
+                         
+                         <div class="widget-text">
+                            <h3>1984</h3>
+                            <p>George Orwell</p>
+                         </div>
+                          
+                          <div id="widget-button">
+                            <button>Borrow</button>
+                            <button>Return</button>
+                        </div>
+                    </div>----->
+                    <!----===================--->
+                    <!-------
+                    <div class="widgets">
+                        <div>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSTSqbr774tIwJ1Eguqm8wbGHXU1jDwrvc6cRaSBNJxCWJGQyK3Fi2pyP7Xi1LgZQ0E1Asvm-ETrIGVnrieoFecO221p6BkgMbAJXfhNGK4sNu0XR_51aBNoqt0AmabHCiQTe0rVuWAZy_3-WUFWH-QH1ZuMTmBAXG83Q6QC-IK3V0gy9Wjh-_0hf1CR2TTdFDhP3HQtk0b2LFN22XhyqeJ_sZGpeZ9uKwVEwjarpAjMYVRF0QExzRR-iv-2sbhGIgxsy6tiPbZGE" alt="">
+                        </div>
+                        <button id="not-avaiable">On Loan</button>
+                         
+                         <div class="widget-text">
+                            <h3>The Great Gatsby</h3>
+                            <p>F. Scott Fitzgerald</p>
+                           
+                         </div >
+                          
+                          <div id="widget-button">
+                            <button>View Details</button>
+                        </div>
+                    </div>
+                    ------>
+                    
+                </div>
+                
+                <!--Footenation-->
+                <div class="pagination ">
+                    <a href="">
+                        <span class="glyphicon glyphicon-chevron-left"></span>
+                        </a>
+                    <a href="" class="active">1</a>
+                    <a href="">2</a>
+                    <a href="">3</a>
+                    <a href=""><span>...</span></a>
+                    <a href="">10</a>
+                    <a href="">
+                        <span class="glyphicon glyphicon-chevron-right"></span>
+                    </a>
+                </div>
+
+            </section>
+            
+        </main>
+        <script type="module" src="./practise.js"></script>
+    </body>
+
+</html>

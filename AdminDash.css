@@ -1,0 +1,293 @@
+/*Font Family*/
+@font-face {
+    font-family: WorkSans;
+    src: url("./font/WorkSans/static/WorkSans-Regular.ttf");
+}
+@font-face {
+    font-family: WorkSans1;
+    src: url("./font/WorkSans/static/WorkSans-Bold.ttf");
+}
+
+@font-face {
+    font-family:Inter;
+    src: url("./font/static/Inter_28pt-Regular.ttf");
+}
+/*_______________________________________________________________*/
+
+/*-------|| roots ||-------*/
+:root{
+    --primary:#e69419;
+    --background-light: #f8f7f6;
+    --background-dark: #211b11;
+}
+/*____________________________________________*/
+
+/*-------|| body ||-------*/
+body{
+    font-family: WorkSans;
+    background-color: var(--background-light);
+}
+/*-------|| Navigation ||-------*/
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*-Left-*/
+.nav-left{
+    display: flex;
+    margin-left: 5vh;
+    
+}
+.nav-left svg{
+    width: 10%;
+    color: #e69419;
+    padding-right: 2vh;
+}
+.nav-left h2{
+    font-size: 30px;
+    padding-left: 1vh;
+    padding-right: 2vh;
+    font-family: WorkSans1;
+}
+/*=========*/
+
+/*-middle-*/
+.nav-links a{
+    text-decoration: none;
+    padding-right: 2vh;
+    font-size: 18px;
+    color:#211b11;
+    font-family: WorkSans1;
+}
+
+#link-coloured{
+    color: #e69419;
+}
+/*=========*/
+
+/*-right-*/
+#noti-but{
+    border: none;
+    background-color: white;
+    padding: 10px 30px;
+    border-radius: 0.5;
+    
+}
+.glyphicon-bell{
+    font-size: 18px;
+    margin-right: 5vh;
+    color: black;
+    width: 40%;
+}
+
+.nav-right img{
+    width: 25%;
+}
+/*=========*/
+/*_______________________________________________________________*/
+hr{
+    border: 0.5 solid #ddd;
+    margin-bottom: 5vh;
+}
+/*_______________________________________________________________*/
+.main-sec{
+    width: 80%;
+    margin: auto;
+}
+/*_______________________________________________________________*/
+
+/*<!--2nd section-->*/
+.sec2{
+    margin-bottom: 7vh;
+    
+}
+.sec2 h1{
+    font-size: 42px;
+    font-family: WorkSans1;
+}
+    /*------------*/
+.sec2 p{
+    font-size: 22px;
+    color: #888;
+}
+/*_______________________________________________________________*/
+
+
+/*<!--3rd section-->*/
+h2{
+    font-size: 26px;
+    font-family: WorkSans1; 
+    margin-bottom: 2vh;
+    color: #211b11;
+}
+.sec3{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5vh;
+    margin-bottom: 10vh;
+}
+.widget{
+    border:1px solid #ddd;
+    width: 20%;
+    border-radius: 24px;
+    padding-left: 5vh;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+}
+.widget p{
+    padding-top: 1vh;
+    font-size: 20px;
+}
+.widget h3{
+    font-family: WorkSans1;
+    font-size: 36px;
+}
+/*_______________________________________________________________*/
+
+/*<!--4th section-->*/
+.sec4{
+    display: flex;
+    justify-content: space-between;
+    
+}
+ /*----left-top-----*/
+ .sec4-left{
+   
+    width: 65%;
+ }
+ .widget-top{
+    display: flex;
+    justify-content: space-between;
+ }
+ .widget2{
+    border:1px solid #ddd;
+    width: 45%;
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 1vh;
+    padding-bottom: 2vh;
+    margin-bottom: 2vh;
+ }
+ .widget2 h3{
+    font-family: WorkSans1;
+    font-size: 20px;
+ }
+ .widget2 p{
+    font-size: 18px;
+ }
+ button{
+    padding: 10px 20px;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: black;
+    background-color: white;
+ }
+ .glyphicon-arrow-right{
+    color: black;
+    font-size: 12px;
+    padding-left: 1vh;
+ }
+
+ /*----left-mid-----*/
+
+
+ /*----left-bottom-----*/
+.widget1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border:1px solid #ddd;
+    
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+    margin-bottom: 2vh;
+    padding-right: 1vh;
+}
+h3{
+    font-family: WorkSans1;
+    font-size: 20px;
+}
+p{
+    font-size: 16px;
+    color: #211b11;
+}
+.widget1 button{
+    padding-left: 1vh;
+}
+
+ /*-----================-------*/
+ /*----right-----*/
+ .sec4-right{
+    
+    width: 30%;
+ }
+
+ /*----top-right-----*/
+ .widget3{
+    border:1px solid #ddd;
+    
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 1vh;
+    padding-bottom: 2vh;
+    margin-bottom: 2vh;
+ }
+ .widget3 a{
+    color: #e69419;
+    font-size: 16px;
+    font-family: WorkSans1;
+ }
+/*----bottom-right-----*/
+.sec4-profile{
+    border:1px solid #ddd;
+    border-radius: 24px;
+    padding-left: 2vh;
+    padding-top: 1vh;
+    padding-bottom: 2vh;
+    margin-bottom: 2vh;
+}
+.profile{
+    display: flex;
+    border: solid violet;
+    
+    margin-bottom: 2vh;
+}
+.profile img{
+    width: 50%;
+    
+}
+#profile-text{
+    
+    
+}
+.profile h4{
+    font-family: WorkSans1;
+    margin-bottom:5px;
+}
+.profile p{
+    margin-top: 0;
+}
+.sec4-profile button{
+    border:1px solid #ddd;
+    border-radius: 24px;
+    padding: 5px 30px;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+.material-symbols-outlined{
+    padding: 10px;
+    font-size: 20px;
+}
+ /*-----================-------*/
+/*_______________________________________________________________*/
+
+
+
+

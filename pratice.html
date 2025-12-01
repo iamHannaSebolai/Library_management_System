@@ -1,0 +1,61 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="./practise.css">
+    <title>Document</title>
+
+    <style>
+      .search {
+         margin-top: 2vh;
+         flex-grow: 1; /* Allow input to take available space */
+         padding: 8px;
+         width:70%;
+         border: 1px solid #ccc;
+         border-radius: 24px;
+         font-size: 16px;
+         padding-right: 2vh;  
+      }
+      /* Placeholder text styling */
+      .search::placeholder {
+         color: #888;
+         font-family: WorkSans;
+         padding-left: 3vh;
+         font-size: 18px;
+      }
+
+      #search-icon1{ 
+    /*
+    position: absolute;
+    float: right;*/
+    position: absolute;
+    top:2vh;
+    right: 105vh;
+    border-radius:50%;
+    padding:8px 8px;
+    border: none;
+    background-color: white;
+    color: #888;
+}
+    </style>
+ </head>
+
+ <body>
+
+   <form action=""> 
+                   
+      <button type="submit" id="search-icon1"><i class="fa fa-search"></i></button>              
+      <input type="text" class="search" id="search-i" placeholder="Search for books by title,author or keyword..." >         
+   </form>
+
+   <div class="main-books"></div>
+
+   <script type="module" src="./practise.js"></script>
+ </body>
+ </html>
+ 

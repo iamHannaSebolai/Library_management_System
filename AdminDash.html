@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+    
+    <link rel="stylesheet" href="./AdminDash.css">
+    <title>Admin Dashboard</title>
+</head>
+<body>
+   <!--Navigation Bar--> 
+   <nav>
+    <!--Left-->
+        <div class="nav-left">
+            <img src="" alt="">
+            <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+            <h2>Library Admin Panel</h2>
+        </div>
+    <!------------------------>
+        <!--middle link-->
+        <div class="nav-links">
+            <a href="#" id="link-coloured">Dashboard</a>
+            <a href="./librarianDash.html">User Management</a>
+            <a href="#">Sysem Configuration</a>
+            <a href="#">Repots & Analytics</a>
+        </div>
+    <!------------------------>
+        <!--right-->
+        <div class="nav-right">
+            <button id="noti-but"><span class="glyphicon glyphicon-bell"></span></button>
+            <img src="./profile images/avatar-anisha.png" alt="">
+        </div>
+    
+   </nav>
+   <hr>
+    <!--_______________________________________________________________-->
+    <main class="main-sec">
+        <!--2nd section--> 
+        <div class="sec2">
+            <h1>Admin Dashboard</h1>
+            <p>Welcome back, Admin! Here's an overview of the library system.</p>
+        </div>
+        <!--_______________________________________________________________-->
+
+        <!--3rd section - quick stats--> 
+        <h2>Dashboard Overview</h2>
+
+        <section class="sec3">
+            <div class="widget">
+                <p>Total Students</p>
+                <h3>1,250</h3>
+            </div>
+            <!------------------------>
+            <div class="widget">
+                <p>Total Stuff</p>
+                <h3>50</h3>
+            </div>
+            <!------------------------>
+            <div class="widget">
+                <p>Pending Approvals</p>
+                <h3>12</h3>
+            </div>
+            <!------------------------>
+            <div class="widget" id="overdue">
+                <p>Alerts</p>
+                <h3>5</h3>
+            </div>
+            <!------------------------>
+        </section>
+        <!--_______________________________________________________________-->
+
+        <!--4th section-->
+        <main class="sec4">
+            <!--left-->
+            <section class="sec4-left">
+                <h2>User Management</h2>
+                <!--=========-->
+                <!-- left-top -->
+                <div class="widget-top">
+                    <div class="widget2">
+                        <h3>Manage Students</h3>
+                        <p>View,edit, and manage student accounts.</p>
+                        <button>Manage<span class="glyphicon glyphicon-arrow-right"></span></button>
+                    </div>
+                    <!--**********-->
+                     <div class="widget2">
+                        <h3>Manage Staff</h3>
+                        <p>Manage librarian and other staff accounts.</p>
+                        <button>Manage<span class="glyphicon glyphicon-arrow-right"></span></button>
+                    </div>
+                </div>
+                <!--**********-->
+                <!-- left-mid -->
+                <div class="widget2">
+                    <h3>Manage Admins</h3>
+                    <p>manage administrator accounts and permissions.</p>
+                    <button>Manage<span class="glyphicon glyphicon-arrow-right"></span></button>
+                </div>
+                <!--=========-->
+
+                <!-- bottom-left-->
+                <h2>System Configuration</h2>
+                <div class="widget1">
+                    <div>
+                        <h3>Borrowing Policies</h3>
+                        <p>Set and manage rules for borrowing books.</p>
+                    </div>
+                    <div>
+                        <button>Configure <span class="glyphicon glyphicon-arrow-right"></span></button>
+                    </div>
+                    
+                    
+                </div>
+                <!--**********-->
+                <div class="widget1">
+                    <div>
+                        <h3>Fines</h3>
+                        <p>Configure fines for overue or damaged books.</p>
+                    </div>
+                    <div>
+                        <button>Manage <span class="glyphicon glyphicon-arrow-right"></span></button>
+                    </div>
+                    
+                </div>
+                <!--**********-->
+                <div class="widget1">
+                    <div>
+                        <h3>Notification Settings</h3>
+                        <p>Manage email and in-app Notifications.</p>
+                    </div>
+                    <div>
+                        <button>Manage <span class="glyphicon glyphicon-arrow-right"></span></button>
+                    </div>
+                    
+                </div>
+                <!--**********-->
+                <div class="widget1">
+                    <div>
+                        <h3>Backup & Restore</h3>
+                        <p>Schedule backups and restore system data.</p>
+                    </div>
+                    <div>
+                        <button>Manage <span class="glyphicon glyphicon-arrow-right"></span></button>
+                    </div>
+                    
+                </div>
+                
+            </section>
+            
+            <!------------------------>
+            <!--right-->
+            <section class="sec4-right">
+                <h2>Reports & Analytics</h2>
+                <!--=========-->
+                <!-- top-right-->
+                <div class="sec4-topt-right">
+                    <div class="widget3">
+                        <h3>Borrowing Trends</h3>
+                        <p>Analyze borrowing patterns over time.</p>
+                        <a href="">View Report</a>
+                    </div>
+                    <!--**********-->
+                    <div class="widget3">
+                        <h3>Overdue Statistics</h3>
+                        <p>Track overdue books and fines.</p>
+                        <a href="">View Report</a>
+                    </div>
+                    <!--**********-->
+                    <div class="widget3">
+                        <h3>Popular Books</h3>
+                        <p>Identify the most borrowed books.</p>
+                        <a href="">View Report</a>
+                    </div>
+                    <!--**********-->
+                    <div class="widget3">
+                        <h3>Staff Activity</h3>
+                        <p>Monitor staff activities and performance.</p>
+                        <a href="">View Report</a>
+                    </div>
+                </div>
+                <!--=========-->
+                <!-- bottom-right-->
+                 <h2>Profile & Settings</h2>
+                <section class="sec4-profile">
+                    <div class="profile">
+                        <div>
+                            <img src="./profile images/avatar-anisha.png" alt="">
+                        </div>
+                        <div id="profile-text">
+                            <h4>Admin</h4>
+                            <p>admin1@library.com</p>
+                        </div>
+                    </div>
+                    <button><span class="material-symbols-outlined text-base"> person </span>Edit Profile</button> <br>
+                    <button><span class="material-symbols-outlined text-base"> lock </span>Change Password</button> <br>
+                    <button id="logout-but"><span class="material-symbols-outlined text-base"> logout </span>Logout</button>
+                </section>
+                 
+            </section>
+            
+            
+            <!------------------------>
+        </main>
+        
+        <!--_______________________________________________________________-->
+
+    </main>
+    <script type="module" src="./auth.js"></script>
+</body>
+</html>
+
+

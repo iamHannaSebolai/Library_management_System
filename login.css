@@ -1,0 +1,155 @@
+/*-----|| family font||---------*/
+@font-face {
+    font-family:Inter;
+    src: url("./font/Inter/static/Inter_18pt-Regular.ttf");
+}
+@font-face {
+    font-family:Inter1;
+    src: url("./font/Inter/static/Inter_18pt-ExtraLightItalic.ttf");
+}
+@font-face {
+    font-family:Inter2;
+    src: url("./font/Inter/static/Inter_18pt-SemiBold.ttf");
+}
+
+/*-----------------------------------------------*/
+
+/*-----|| root ||---------*/
+:root{
+    /*---background---*/
+
+    /*---nav bar---*/
+    --text:#1C2736;
+    /*---form---*/
+    --form-white:#FCFCFC;
+    /*text*/
+    --text-tan:#311815;
+    --text-p:#CACCD1;
+    /*input field*/
+    --text-black:#A4A7B0;
+    /*button*/
+    --but-background:#8D6E63;
+    --but-text:#D2C7C3;
+    /*forgot password*/
+    --light-brown:#A58D85;
+    /*bottom*/
+}
+
+/*-----------------------------------------------*/
+
+/*-----|| body ||---------*/
+body{
+    font-family: Inter;
+    background-color: peachpuff
+}
+/*-----------------------------------------------*/
+/*-----|| Navigation Bar ||---------*/
+nav{
+    margin-top: 3vh;
+    margin-left: 6vh;
+    margin-bottom: 10vh;
+}
+h1{
+    font-family: Inter3;
+    color: #1C2736;
+    
+}
+/*-----------------------------------------------*/
+
+/*-----|| Login section ||---------*/
+
+.login{
+    margin-top: 10vh;
+    
+    border-radius: 20px;
+    width: 25%;
+    margin: auto;
+    text-align: center;
+    /**/
+    background-color: white;
+}
+/*----text------*/
+.text{
+    padding-top: 1vh;
+}
+h2{
+    color: #311815;
+    font-family: Inter3;
+    font-size: 32px;
+    margin-bottom: 0px;
+    
+}
+.text p{
+    margin-top: 0px;
+    color:#A3A8B1;
+    font-size: 18px;
+}
+/*________________*/
+
+/*----enter information------*/
+.input-box input{
+    width:80%;
+    padding: 1vh;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: #A3A8B1;
+    font-family: Inter;
+}
+::placeholder{
+    color: var(--but-background)
+}
+/*--------------*/
+select{
+    width:85%;
+    padding: 1vh;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    font-family: Inter;
+    border: 1px solid #A3A8B1;
+}
+
+/*--------------*/
+
+/*--------------*/
+/*________________*/
+/*----login button------*/
+button{
+    width:85%;
+    padding: 1vh;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: var(--but-background);
+    color: white;
+    margin-bottom: 2vh;
+    border: none;
+    font-family: Inter;
+}
+/*________________*/
+/*----forgot password------*/
+a{
+    text-decoration: none;
+    color: var(--but-background);
+}
+
+.forgot{
+    margin-bottom: 2vh;
+}
+
+hr{
+    width: 80%;
+    border-top:  #A3A8B1;
+    margin-bottom: 2vh;
+}
+/*________________*/
+/*----bottom section------*/
+.signup{
+    padding-bottom: 2vh;
+}
+.signup p{
+    color: #A3A8B1;
+}
+/*________________*/
+/*-----------------------------------------------*/

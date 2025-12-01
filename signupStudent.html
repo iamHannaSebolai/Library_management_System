@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>Library Management System - SignUp Page</title> 
+        <link rel="stylesheet" href="./signup.css">
+
+    </head>
+    <body>
+        <!--Form section-->
+        <section >
+            <!----text-->
+            <div class="text">
+                <h1>Create an Account</h1>
+                <p>Join our library community</p>
+            </div>
+            <!--________________________-->
+            <!----Enter information-->
+            <div class="input-box">
+                <p>Full Name</p>
+                <input type="text" id="name" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Email Address</p>
+                <input type="email" id="email" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Password</p>
+                <input type="password" id="password" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Confirm Password</p>
+                <input type="password" id="Confirm-password" required>
+            </div>
+            <!------------------------>
+            <p>Role</p>
+            <select  id="role">
+                <option value="Student">Student</option>
+                <option value="Librarian">Librarian</option>
+            </select>
+            <!------------------------>
+            <p>Department/Faculty</p>
+            <select id="faculty">
+                <option value="Arts">Faculty of Arts</option>
+                <option value="Humanities">Faculty of Humanities</option>
+                <option value="Technology">Faculty of Science & Technology</option>
+                <option value="Education">Faculty of Education</option>
+                <option value="Medicine">Faculty of Health Sciences</option>
+                <option value="Engineering">Faculty of Engineering</option>
+                <option value="Business">Faculty of Business & Economics</option>
+                <option value="Law">Faculty of Law</option>
+                <option value="Social">Faculty of Social Sciences</option>
+                <option value="Agriculture">Faculty of Agriculture</option>
+            </select>
+            <!--________________________-->
+
+            <!----Accept T&Cs-->
+            <div class="T-and-C">
+                <input type="checkbox" required>
+                <label for="">I accept the <a href="" target="_blank">Terms & Conditions</a></label>
+            </div>
+            <!--________________________-->
+
+            <!----SignUp Button-->
+            <div>
+                <button type="submit" id="but-signUp">Sign Up</button>
+            </div>
+            <!--________________________-->
+            <!----Bottom text-->
+            <div>
+                <p id="login">Already have an account? <a href="./login.html">Log in</a></p>
+            </div>
+            <!--________________________-->
+        </section>
+        <script type="module" src="./auth.js">
+            
+        </script>
+    </body>
+</html>

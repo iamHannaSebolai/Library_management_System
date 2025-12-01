@@ -1,0 +1,134 @@
+/*Section4 - Book Management*/
+body{
+    width: 80%;
+    margin: auto;
+}
+.main-books{
+    margin-top: 5vh;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    
+}
+.sec4{
+    display: flex;
+    justify-content: space-between;
+}
+.book-info{
+    padding-bottom: 5vh;
+}
+/*------------*/
+
+
+
+
+
+ /*-leftt-*/
+ /*
+ .sec4-left{
+    border:1px solid #ddd;
+    border-radius: 24px;
+    width:60%;
+    padding-left: 2vh;
+    background-color: #FEFDFD;
+ }
+ .sec4-left h4{
+    padding-top: 1vh;
+    padding-bottom: 1ch;
+ }
+ h4{
+    font-size: 22px;
+    font-family: WorkSans1;
+ }
+ table{
+    width: 90%;
+    margin-bottom: 5vh;
+
+ }
+
+th,td{
+    padding-left: 2vh;
+}*/
+
+/*column*//*
+th{
+    font-size: 18px;
+    padding: 15px;
+    background-color: #ddd;
+    
+}
+
+tr{
+    border: 1px solid #ddd;
+    
+}*/
+
+/*row*//*
+td{
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+}
+td p{
+    font-size: 16px;
+    color: black;
+
+}
+td button{
+    border-radius: 24px;
+    border: none;
+}
+.action-but button{
+    background-color: white;
+    color:#888;
+}
+#avai{
+    background-color: #A8CEB5;
+}
+#avai1{
+    background-color: #F0E7B3;
+}
+#avai2{
+    background-color: #DAA9A9;
+}
+*/
+/*------------*/
+
+ /*-right-*//*
+ .sec4-right{
+    width: 30%;
+    border:1px solid #ddd;
+    border-radius: 24px;
+    padding-left: 2vh;
+    background-color: #FEFDFD;
+ }
+
+ .sec4-right h4{
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+ }
+ .sec4-right p{
+    font-size: 18px;
+    color: black;
+ }
+ .sec4-right input{
+    width:80%;
+    padding: 1vh;
+    border: 1px solid #A3A8B1;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 1vh;
+    color: #A3A8B1;
+    
+ }
+ .sec4-right button{
+    width:80%;
+    padding: 1vh;
+    font-size: 20px;
+    font-family: WorkSans1;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 2vh;
+    background-color: #e69419;
+    color: white;
+ }*/
+/*------------*/
+/*_______________________________________________________________*/

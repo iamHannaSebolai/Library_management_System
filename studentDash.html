@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+     <link rel="stylesheet" href="./studentDash.css">
+    <title>Student dashbaord</title>
+</head>
+<body>
+    <!--Navigation Bar-->
+    <nav>
+            <!--Left-->
+        <div class="nav-left">
+            <svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path>
+            </svg>
+            <h3>BookWise</h3>
+        </div>
+        <!------------------------>
+
+            <!--middle link-->
+        <div class="nav-links">
+            <a href="./StudentPortal.html">Home</a>
+            <a href="#" id="link-used">My Books</a>
+            <a href="#">Wishlist</a>
+            <a href="#">History</a>
+        </div>
+        <!------------------------>
+            <!--right-->
+        <div class="nav-right">
+            <button id="noti-but"><span class="glyphicon glyphicon-bell"></span></button>
+            <img src="./profile images/avatar-ali.png" alt="">
+        </div>
+    </nav>
+
+    <hr>
+    <!--_______________________________________________________________-->
+    <main>
+    <!--2nd section-->
+    <section class="sec2">
+        <h1>My Books</h1>
+        <button> + Add Books</button>
+    </section>
+    <!--_______________________________________________________________-->
+
+    <!--3rd section - quick stats-->
+    <h2>Quick Stats</h2>
+    <section class="sec3">
+        <div class="widget">
+            <p>Total Books Borrowed</p>
+            <h3>15</h3>
+        </div>
+        <!------------------------>
+        <div class="widget">
+            <p>Currently Borrowed</p>
+            <h3 id="borrowed-books"></h3>
+        </div>
+        <!------------------------>
+        <div class="widget">
+            <p>Reserved Books</p>
+            <h3>2</h3>
+        </div>
+        <!------------------------>
+        <div class="widget" id="overdue">
+            <p>Overdue Books</p>
+            <h3>1</h3>
+        </div>
+        <!------------------------>
+    </section>
+    <!--_______________________________________________________________-->
+
+    <!--4th section-->
+    <h2>Current Borrowed Books</h2>
+
+    <section class="sec4">
+        <table>
+            <!--columns-->
+          
+            
+             
+        </table>
+    </section>
+    <!--_______________________________________________________________-->
+
+    <!--5th section-->
+    <h2>Reserved Books</h2>
+    <section class="sec5">
+        <div class="books">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQJ5jtjBe_B1c7dazR7cLJe9ZHyFHzPpCEEBJmUOGc1nlZj5QAeN-LhtrcNnylNWU1SqDlhaaS2LjoA8UvzXVC5TGO5YYe1Vtu_r2qIjhrZWhvoTzRl8k0zLSApfPYEftjaLPcUDBFDAxXnYxGfJPr6XA0gR41-2ESgnzwAnPFx6nJnWSd4QZFsjFiUZ9CF-L_lICPejNAFezGfe9G9NSOhGsC_VMRJuBhVbm3r_OqFTSoBt2PmPYh_sp5VbqGWv7s6EIwsDEGodQ" >
+            <div class="books-text">
+                <h4>Shadows of the Past</h4>
+                <p>Nathaniel Blackwood</p>
+                <button>1st in line</button>
+            </div>
+            <div class="books-but">
+                <button id="but-borrow">Borrow Now</button>
+                <button id="but1">Cancel</button>
+            </div>
+        </div>
+        <!------------------------>
+        <div class="books">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUGc1VzomOmnQQsZEZDPUUhZvQgl0FoSNpGLQCZqgoVgqTyEk2hoRwZ_tFijdtL2i1oF5iNIQzDWuFd2yxeiiCs8oDW4MOYjwCTxJOhbbbcOHs5kSHgO-kJ3mGa6glmDu8fdDon_Cgc6vQBJT8sixUBrlZ5ZVP_eAxfwr6ipkRUYFq70cpAaCfptuhPkLD6ArNJjmKzXfHaErxs0my5_VNGRWXpNwWFvDescA6D5kYCq0T6FJCZYlS-pClMeMIQG3nAFv5qb4SoTA">
+            <div class="books-text">
+                <h4>The Silent Witness</h4>
+                <p>Olivia Grant</p>
+                <button>2nd in line</button>
+            </div>
+            <div class="books-but">
+                <button id="but-cancel">Cancel</button>
+            </div>
+        </div>
+    </section>
+    <!--_______________________________________________________________-->
+
+    <!--6th section-->
+    <h2>Borrowing History</h2>
+    <section class="sec6">
+        <table>
+            <!--columns-->
+            <tr>
+                <th>Book</th>
+                <th>Borrowed </th>
+                <th>Returned</th>
+                <th>Status</th>
+                <th></th>
+            </tr>
+
+            <!--row1-->
+            <tr>
+                <td>
+                    <div id="col1">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuApTGgVSvaM6xFOV7QzsvseOZZhhZoC6tLQxa4AV0vJA_XIaUrz37z5kKrWo83sM4RGCq4lOjbG6pvzLLtW-VgOYu4_yDzWePuEiD7op1LCYfLxm6N1Rkg0IwfmvDGQASmBovVskeB9OTR7KRwhJv414A5jdgeoAC8zSHX5q4GEHi55GlWQ-7zv1t2dwl2_2RXCZ-rKtk7cvB6W1Y1W-khsN9djtxgYsqzG42oNP0VWNNjb4LKtfpBo5ZWRACgLc8ueQkwAj1W4JdA">
+                        <div id="col1-text">
+                            <h4>The Dragon's Legacy</h4>
+                            <p>Evelyn Reed</p>
+                        </div>
+                    </div>
+                </td>
+                <td><input type="date" value="2024-06-01"></td>
+                <td><input type="date" value="2024-06-30"></td>
+                <td> <button id="Status-but">On Time</button></td>
+                <td> <button id="review-but">Rate/Review</button> </td>
+            </tr>
+
+            <!--row2-->
+            <tr>
+                <td>
+                    <div id="col1">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwHaEMxQ5L__M8WqIkSDb9KD4MZaTBC94NfaVu7tyX5x7sueC6gfdJNisUSM-45SfBCA6OlhS4KDh2j33RNs47utlx3wwEjadOD-AIECl8RR3dn0TmB4sJV8tTOoDRL0Qw_uRTCzJ-gX16nO0KckPv5cF0Clxu_FX4xHlj3JvIL3FNpX-o5xQsONPRQXfGg2bGG0Zhm7ZE3cMXlFPCJ3dYfPt4fK2ZZhoeNhBakTQ8fOnFD2Ulg3aUI7dtjjelh5FIt-2s2ZvimkE">
+                        <div id="col1-text">
+                            <h4>Galactic Odyssey</h4>
+                            <p>Julian Thorne</p>
+                        </div>
+                    </div>
+                </td>
+                <td><input type="date" value="2024-07-20"></td>
+                <td><input type="date" value="2024-08-19"></td>
+                <td> <button id="Status-but">On Time</button></td>
+                <td> <button id="review-but">Rate/Review</button> </td>
+            </tr>
+
+        </table>
+    </section>
+    <button id="logout-but"><span class="material-symbols-outlined text-base"> logout </span>Logout</button>
+</main>
+
+<!-------
+<script type="module" src="./auth.js"></script>-->
+<script type="module" src="./test.js"></script>
+</body>
+</html>

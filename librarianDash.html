@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="./librarianDash.css">
+    <title>Librarian Dashboard</title>
+</head>
+<body>
+    <!--Navigation Bar-->
+    <nav>
+        <!--Left-->
+        <div class="nav-left">
+            <img src="" alt="">
+            <h2>LibraryMS</h2>
+        </div>
+    <!------------------------>
+
+        <!--middle link-->
+        <div class="nav-links">
+            <a href="#" id="link-coloured">Dashboard</a>
+            <a href="./AdminDash.html">Books</a>
+            <a href="#">Users</a>
+            <a href="#">Circulation</a>
+            <a href="#">Reservations</a>
+            <a href="#">Reports</a>
+            <a href="#">Profile</a>
+        </div>
+    <!------------------------>
+        <!--right-->
+        <div class="nav-right">
+            <img src="./profile images/avatar-richard.png" alt="">
+        </div>
+    <!------------------------>
+    </nav>
+    <hr>
+    <!--_______________________________________________________________-->
+    <main>
+    <!--Section2-->
+        <div class="sec2">
+            <h1>Staff Dashboard</h1>
+            <p>Welcome, Sarah! Here's an overview of the library's operations.</p>
+        </div>
+     <!--_______________________________________________________________-->
+
+      <!--Section3 - Widgets-->
+        <h2>Overview</h2>
+        <section class="sec3">
+
+            <div class="widgets">
+                <div class="widget-img">
+                    <img id="img1" src="./profile images/bookmark-outline.png" alt="" >
+                </div>
+                
+                <div>
+                    <p>Active Borrowings</p>
+                    <h2>152</h2>
+                </div>
+            </div>
+            <!------------------------>
+            <div class="widgets">
+                <div class="widget-img">
+                    <img src="./profile images/warning.png" alt="" id="img2">
+                </div>
+                
+                <div>
+                    <p>Overdue Books</p>
+                    <h2>45</h2>
+                </div>
+            </div>
+            <!------------------------>
+            <div class="widgets">
+                <div class="widget-img">
+                    <img src="./profile images/check-mark.png" alt="" id="img3">
+                </div>
+                
+                <div>
+                    <p>New Reservations</p>
+                    <h2>8</h2>
+                </div>
+            </div>
+            <!------------------------>
+            <div class="widgets">
+                <div class="widget-img">
+                    <img src="./profile images/box.png" alt="" id="img4">
+                </div>
+                
+                <div>
+                    <p>Inventory Summary</p>
+                    <h2>12,500</h2>
+                </div>
+            </div>
+            <!------------------------>
+        </section>
+    <!--_______________________________________________________________-->
+    
+    <!--Section - Edit Book info-->
+    <!-- Modal -->
+    <section id="editModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h3>Edit Book</h3>
+            <label>Title: <input type="text" id="edit-title"></label>
+            <label>Author: <input type="text" id="edit-author"></label>
+            <label>ISBN: <input type="text" id="edit-isbn"></label>
+            <label>Genre: <input type="text" id="edit-genre"></label>
+            <label>Total Copies: <input type="number" id="edit-total"></label>
+            <label>Available Copies: <input type="number" id="edit-available"></label>
+            
+            <button id="saveEdit">Save</button>
+            <button id="closeEdit">Cancel</button>
+        </div>
+     </section>
+
+
+
+    <!--Section4 - Book Management-->
+     <h2>Book Management</h2>
+     <section class="sec4">
+        <div class="sec4-left">
+            <h4>Book List</h4>
+            <table>
+                <!--columns-->
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Status</th>
+                    <th>Available Copies</th>
+                    <th>Actions</th>
+                    
+                </tr>
+                <!--row1-->
+                
+                <!--row2-->
+                
+                <!--row3-->
+                
+            </table>
+        </div>
+        <!------------------------>
+        <div class="sec4-right">
+            
+                <h4>Add/Edit Book</h4>
+                    <!--______---->
+                <p>Title</p>
+                <input type="text" placeholder="Book Title" id="title">
+                    <!--______---->
+                <p>Author</p>
+                <input type="text" placeholder="Author Name" id="autor">
+                    <!--______---->
+                <p>ISBN</p>
+                <input type="text" placeholder="978-..." id="ISBN">
+                    <!--______---->
+                <p>Genre</p>
+                <input type="text" placeholder="Fiction, Sci-Fi..." id="genre">
+                    <!--______---->
+                <p>Total Copies</p>
+                <input type="number" placeholder="Total Copies" id="TotalCopies">
+                    <!--______---->  
+                <br>
+                <button id="book-but">Add Book</button>
+            
+        </div>
+     </section>
+     <!--_______________________________________________________________-->
+
+     <!--Section5 - User Management-->
+     <h2>User Management</h2>
+     <section class="sec5">
+        <h4>New Student Account Approvals</h4>
+        <!--Approvals-->
+        <div class="sec5-info">
+            <div class="sec5-user">
+                <p id="user-name">Alex Johnson</p>
+                <p>alex.j@university.edu</p>
+            </div>
+            <!--______---->
+            <div class="sec5-but">
+                <button id="approve-but">Approve</button>
+                <button id="deny-but">Deny</button>
+            </div>
+        </div>
+                <!------------->
+        <div class="sec5-info">
+            <div class="sec5-user">
+                <p id="user-name">Maria Garcia</p>
+                <p>m.garcia@university.edu</p>
+            </div>
+            <!--______---->
+            <div class="sec5-but">
+                <button id="approve-but">Approve</button>
+                <button id="deny-but">Deny</button>
+            </div>
+        </div>
+        <!------------------------>
+
+        <!--Borrowing history-->
+        <div class="sec5-bottom">
+            <h4>View Borrowing Histories</h4>
+            <input type="text" placeholder="Search by student name or ID...">
+            <button>Search</button>
+        </div>
+     </section>
+     <!--_______________________________________________________________-->
+
+     <!--Section6 - Borrow & Return Management-->
+     <h2>Borrow & Return Management</h2>
+     <section class="sec6">
+        <!--left Section-->
+        <div class="sec6-left">
+            <form action="">
+                <h4>Manual Entry</h4>
+                <p>Book ID/ ISBN</p>
+                <input type="text" >
+                    <!--______---->
+                <p>Student ID</p>
+                <input type="text">
+                 <!--______---->
+                <button id="bor-but">Process Borrow</button>
+                <button id="ret-but">Process Return</button>
+            </form>
+            
+        </div>
+        <!------------------------>
+
+        <!--right Section-->
+        <div class="sec6-right">
+            <h4>Overdue Reminders</h4>
+            <p id="sec6-p">Send reminders to students with overdue books.</p>
+            <div class="sec6-text">
+                <p>Chen, Davis (2 books overdue)</p>
+                <a href="">Send Reminder</a>
+            </div>
+                 <!--______---->
+            <div class="sec6-text">
+                <p>Lee, Jessica (1 book overdue)</p>
+                <a href="">Send Reminder</a>
+            </div>
+            <button>Send All Reminders</button>
+        </div>
+     </section>
+     <!--_______________________________________________________________-->
+
+     <!--Section7 - Reservation Management-->
+     <h2>Reservation Management</h2>
+     <section class="sec7">
+        <h4>Pending Reservations</h4>
+        <table>
+            <!--columns-->
+            <tr>
+                <th>Book Title</th>
+                <th>Student Name</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+            <!--row1-->
+            <tr>
+                <td>Dune</td>
+                <td>Emily White</td>
+                <td><input type="date" value="2023-10-26"></td>
+                <td>
+                    <button id="sec7-but">Approve</button>
+                    <button id="sec7-but1">Deny</button>
+                </td>
+            </tr>
+            <!--row2-->
+            <tr>
+                <td>A Promised Land</td>
+                <td>Kevin Hart</td>
+                <td><input type="date" value="2023-10-25"></td>
+                <td>
+                    <button id="sec7-but">Approve</button>
+                    <button id="sec7-but1">Deny</button>
+                </td>
+            </tr>
+        </table>
+     </section>
+     <!--_______________________________________________________________-->
+
+     <!--Section8 - Reports-->
+     <h2>Reports</h2>
+     <section class="sec8">
+        <div class="widget1">
+            <img src="./profile images/trending_up_24dp_E69419_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+            <h4>Borrowing Trends</h4>
+            <p>View trends over time.</p>
+            <a href="">Generate Report</a>
+        </div>
+        <!------------------------>
+        <div class="widget1">
+            <img src="./profile images/star_24dp_E69419_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+            <h4>Popular Books</h4>
+            <p>See the most borrowed books.</p>
+            <a href="">Generate Report</a>
+        </div>
+        <!------------------------>
+        <div class="widget1">
+            <img src="./profile images/report_24dp_RED_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+            <h4>Overdue Reports</h4>
+            <p>List all overdue items.</p>
+            <a href="">Generate Report</a>
+        </div>
+     </section>
+     <!--_______________________________________________________________-->
+
+     <!--Section9 - Profile Settings-->
+     <h2>Profile & Setttings</h2>
+     <section class="sec9">
+        <form action="">
+            <p>Name</p>
+            <input type="text"  placeholder="Sarah Chen">
+            <p>Email</p>
+            <input type="email"  placeholder="sarah.c@library.staff">
+            <p>New Password</p>
+            <input type="password"  placeholder="••••••••">
+            <br>
+            <button>Update Profile</button>
+        </form>
+     </section>
+     <!--_______________________________________________________________-->
+    </main>
+    <!--<script src="./librarianDash.js"></script>-->
+
+<script type="module" src="./librarianDash.js"></script>
+</body>
+</html>

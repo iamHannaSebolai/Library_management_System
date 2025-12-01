@@ -1,0 +1,130 @@
+/*-----|| family font||---------*/
+@font-face {
+    font-family:Inter;
+    src: url("./font/static/Inter_28pt-Regular.ttf");
+}
+@font-face {
+    font-family:Inter1;
+    src: url("./font/static/Inter_18pt-ExtraLight.ttf");
+}
+@font-face {
+    font-family:Inter2;
+    src: url("./font/static/Inter_28pt-SemiBold.ttf");
+}
+@font-face {
+    font-family:Inter3;
+    src: url("./font/static/Inter_18pt-Bold.ttf");
+}
+/*-----------------------------------------------*/
+
+/*-----|| root ||---------*/
+/*-----------------------------------------------*/
+
+/*-----|| body ||---------*/
+body{
+    font-family: Inter;
+    background-color: #E9E9E9;
+}
+/*-----------------------------------------------*/
+
+/*-----|| Login section ||---------*/
+section{
+    border: solid black;
+    width: 30%;
+    margin: auto;
+    padding-left: 2vh;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.text{
+    text-align: center;
+    margin-bottom: 4vh;
+}
+/*________________*/
+
+h1{
+    font-family: Inter3;
+    margin-bottom: 0px;
+}
+.text p{
+    color:#A3A8B1;
+    font-size: 16px;
+    
+}
+/*--------------*/
+.input-box p{
+    font-family: Inter2;
+}
+
+.input-box input{
+    width:85%;
+    padding: 1vh;
+    border-radius: 20px;
+    font-size: 16px;
+    border: 1px solid #A3A8B1;
+}
+/*--------------*/
+p{
+    font-family: Inter2;
+}
+select{
+    width:90%;
+    padding: 1vh;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-bottom: 2vh;
+    font-family: Inter;
+    border: 1px solid #A3A8B1;
+}
+/*--------------*/
+.T-and-C{
+    margin-bottom: 2vh;
+}
+label{
+    font-size: 18px;
+    font-family: Inter2;
+    color: #A3A8B1;
+}
+a{
+    text-decoration: none;
+    color: #E69419;
+}
+button{
+    width:85%;
+    padding: 1vh;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #E69419;
+    color: white;
+    margin-bottom: 2vh;
+    border: none;
+    font-family: Inter2;
+}
+#login{
+    color: #A3A8B1;
+    font-size: 16px;
+    
+    padding-bottom: 2vh;
+}
+
+/* ------Librarian signup -----*/
+#Librian-but{
+    width:90%;
+    margin-top: 3vh;
+}
+#approval{
+    color: #A3A8B1;
+    font-size: 14px;
+    font-family: Inter;
+    text-align: center;
+}
+/* ------Admin signup -----*/
+#Admin-input{
+    width:85%;
+    padding: 1vh;
+    border-radius: 20px;
+    font-size: 16px;
+    border: 1px solid #A3A8B1;
+    font-family: Inter;
+}

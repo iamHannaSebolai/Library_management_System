@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>Library Management System - SignUp Page</title> 
+        <link rel="stylesheet" href="./signup.css">
+    </head>
+    <body>
+        <!--Form section-->
+        <form>
+           <!----text-->
+            <div class="text">
+                <h1>Staff Sign Up</h1>
+                <p>Create your account to join the library staff</p>
+            </div>
+            <!--________________________--> 
+
+            <!----Enter information-->
+            <div class="input-box">
+                <p>Full Name</p>
+                <input type="text" placeholder="Enter your full name">
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Staff ID / Employee Number</p>
+                <input type="number" placeholder="Enter your staff ID" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Email address</p>
+                <input type="email" placeholder="you@example.com" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Password</p>
+                <input type="password" placeholder="*****" required>
+            </div>
+            <!------------------------>
+            <div class="input-box">
+                <p>Confirm Password</p>
+                <input type="password" placeholder="*****" required>
+            </div>
+            <!----SignUp Button-->
+            <div>
+                <button type="submit" id="Librian-but">Sign Up</button>
+            </div>
+            <!--________________________-->
+            <div>
+                <p id="approval">
+                    Note: Your account will require admin approval
+                    before you can log in.
+                </p>
+            </div>
+        </form>
+    </body>
+</html>
